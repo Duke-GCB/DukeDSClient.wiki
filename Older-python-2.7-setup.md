@@ -2,7 +2,7 @@ For python 2 the preferred version is 2.7.9+ as it contains a functional ssl mod
 
 In testing the Redhat patched python version 2.7.8 works without modification.
 
-This error can occur if you are using a python < 2.7.9 with an unpatched ssl module:
+This following error can occur if you are using a python < 2.7.9 with an unpatched ssl module:
 ```
 InsecurePlatformWarning: A true SSLContext object is not
 available. This prevents urllib3 from configuring SSL appropriately and 
