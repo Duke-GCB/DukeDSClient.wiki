@@ -17,4 +17,5 @@ Further more it can think invalid certificates are valid.
 __Patching your python ssl__
 
 There is this guide to fix the ssl module: https://urllib3.readthedocs.io/en/latest/user-guide.html#ssl-py2, but in practice I have seen this fail to install.
-There are also recommendations online to run `pip install pyopenssl ndg-httpsclient pyasn1`, these have also failed for me. root may be required to install additional dependancies needed by these fixes. 
+Here is a stack overflow question with some options to try and fix your ssl module: http://stackoverflow.com/questions/29134512/insecureplatformwarning-a-true-sslcontext-object-is-not-available-this-prevent.
+root may be required to install additional dependancies needed by these fixes. 
