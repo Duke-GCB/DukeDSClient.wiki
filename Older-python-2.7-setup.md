@@ -12,8 +12,6 @@ https://urllib3.readthedocs.org/en/latest
 /security.html#insecureplatformwarning.
 ```
 
-Further more it can think invalid certificates are valid.
-
 
 ### Options for patching your python ssl
 
