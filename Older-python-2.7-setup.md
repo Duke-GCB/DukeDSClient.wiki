@@ -18,4 +18,5 @@ __Options for patching your python ssl__
 
 - Official guide to fix the ssl module: https://urllib3.readthedocs.io/en/latest/user-guide.html#ssl-py2 (in practice I have seen this fail to install)
 - Stack overflow question with some options to try: http://stackoverflow.com/questions/29134512/insecureplatformwarning-a-true-sslcontext-object-is-not-available-this-prevent.
+
 root may be required to install additional dependancies needed by these fixes. 
