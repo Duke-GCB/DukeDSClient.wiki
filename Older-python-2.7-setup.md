@@ -1,3 +1,4 @@
+### python ssl module bug
 For python 2 the preferred version is 2.7.9+ as it contains a functional ssl module.
 
 In testing the Redhat patched python version 2.7.8 works without modification.
@@ -14,7 +15,7 @@ https://urllib3.readthedocs.org/en/latest
 Further more it can think invalid certificates are valid.
 
 
-__Options for patching your python ssl__
+### Options for patching your python ssl
 
 - Official guide to fix the ssl module: https://urllib3.readthedocs.io/en/latest/user-guide.html#ssl-py2 (in practice I have seen this fail to install)
 - Stack overflow question with some options to try: http://stackoverflow.com/questions/29134512/insecureplatformwarning-a-true-sslcontext-object-is-not-available-this-prevent.
