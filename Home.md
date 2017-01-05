@@ -1,2 +1,2 @@
 Welcome to the DukeDSClient wiki!
-![alt text](TopLeftMenu.png "Logo Title Text 1")
+![alt text](https://github.com/Duke-GCB/DukeDSClient/wiki/images/TopLeftMenu.png "Logo Title Text 1")
