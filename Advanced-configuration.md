@@ -8,7 +8,7 @@ The user configuration file location is overridable by setting the environment v
 - `url` - url to the DukeDS service. (default=https://api.dataservice.duke.edu/api/v1) This can be set to the dev or uatest servers for testing purposes.
 - `user_key` - key that identifies the user we are using with the DukeDS service.
 - `agent_key` - key that identifies the software agent we are using with the DukeDS service.
-- `auth` - temporary authorization token to use instead of user_key/agent_key
+- `auth` - temporary authorization token to use instead of user_key/agent_key. (default= value of `DUKE_DATA_SERVICE_AUTH` environment variable).
 - `upload_bytes_per_chunk ` - size of a chunk of a file uploaded to DukeDS. (default=100MB)- can change how long it takes to upload a file (download chunk size is programmatically determined).
 - `upload_workers` - how many workers (CPUs) to use when uploading. (default=number CPUs on machine)
 - `download_workers ` - how many workers (CPUs) to use when downloading. (default=number CPUs on machine)
