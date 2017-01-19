@@ -5,7 +5,7 @@ One way to create the ~/.ddsclient file is use Notepad.
 * Open Notepad, paste in the data from your clipboard from the above guide. 
 * Click File -> Save As.
 * Navigate to your home directory by typing in "%HOMEPATH%" into the address bar at the top.
-On my version it takes me to C:\Users\<username> but this varies with different windows version.
+On Windows 7 it should take you to C:\Users\<username>, but this varies with different windows versions.
 * Chose 'All files' for the 'Save as type' dropdown.
 * Then type '.ddsclient' into the file name.
 If your version of windows will not accept this name you can try '.ddsclient.'.
@@ -19,3 +19,6 @@ On your desktop create a shortcut:
 * Click Next.
 * Change Target to "C:\Windows\System32\cmd.exe /K CHCP 65001 && set PYTHONIOENCODING=UTF-8"
 * Change Start in to %HOMEPATH%.
+
+Doubleclick this shortcut to start a terminal for using ddsclient.
+If you just open cmd.exe you will get an error about unicode support using ddsclient.
