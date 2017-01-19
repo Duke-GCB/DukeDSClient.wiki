@@ -5,7 +5,7 @@ One way to create the ~/.ddsclient file is use Notepad.
 * Open Notepad, paste in the data from your clipboard from the above guide. 
 * Click File -> Save As.
 * Navigate to your home directory by typing in "%HOMEPATH%" into the address bar at the top.
-On my version it takes me to C:\Users\<username>
+On my version it takes me to C:\Users\<username> but this varies with different windows version.
 * Chose 'All files' for the 'Save as type' dropdown.
 * Then type '.ddsclient' into the file name.
 If your version of windows will not accept this name you can try '.ddsclient.'.
