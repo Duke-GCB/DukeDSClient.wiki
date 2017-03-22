@@ -43,36 +43,38 @@ Sharing is intended as the first step in a data delivery workflow. As the owner,
 To share a project:
 
 ```
-ddsclient share -p <Project Name> --user <NetID>
+ddsclient share -p <Project Name> --user <username>
 ```
 
 or
 
 ```
-ddsclient share -p <Project Name> --email <email.address@duke.edu>
+ddsclient share -p <Project Name> --email <email.address@comain.com>
 ```
 
-*Sharing by NetID is recommended, as sharing by email address will fail if the recipient has never logged into Duke Data Service.*
+*Specifying recipient by username (NetID for Duke users)  is recommended, as sharing by email address will fail if the recipient has never logged into Duke Data Service.*
 
 When sharing a project, the recipient will be assigned the **file_downloader** role. To specify a different role, use the `--auth_role` flag. Roles can be listed with `ddsclient list_auth_roles`.
 
 ## Delivering a project
 
-After sharing and reviewing the project, the owner can deliver it to the customer. This step is customizable, but it removes any shared permissions, copies the project, and begins a transfer of that copied project to the customer.
+After sharing and reviewing the project, the owner can deliver it to the customer. It removes any shared permissions, copies the project, and begins a transfer of that copied project to the customer.
 
 To deliver a project:
 
 ```
-ddsclient deliver -p <Project Name> --user <NetID>
+ddsclient deliver -p <Project Name> --user <username>
 ```
 
 or
 
 ```
-ddsclient deliver -p <Project Name> --email <email.address@duke.edu>
+ddsclient deliver -p <Project Name> --email <email.address@domain.com>
 ```
 
-### Notes
+*Specifying recipient by username (NetID for Duke users) is recommended, as sharing by email address will fail if the recipient has never logged into Duke Data Service.*
+
+### Customizing delivery
 
 `ddsclient deliver` will copy the project before transferring. To do so, it downloads it entirely to local disk, and then uploads that to a new project. This lets the provider keep the original, but can be disabled with the `--skip_copy_project` argument:
 
