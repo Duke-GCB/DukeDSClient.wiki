@@ -2,11 +2,11 @@ As part of an initiative to promote good data stewardship practices for data pro
 
 We've designed a data delivery workflow to streamline the following activities:
 
-1. After uploading a dataset to DukeDS as a project, providers can share it in read-only mode with a customer (`ddsclient share`)
-2. Customers receive an email notification of the share, and can reply with feedback
-3. Upon finalization of the data set, providers can initiate delivery of the uploaded project to a customer (`ddsclient deliver`). By default, this will deliver a copy of the project.
-4. Customers receive an email notification that the project is ready for delivery, and are directed to a website to accept or decline
-5. Upon acceptance, the project is transferred to the user. Upon decline, it is not and the user must provide a reason. In either case, email notifications are sent to the provider.
+1. After uploading a dataset to DukeDS as a project, providers can share it in read-only mode with a recipient (`ddsclient share`). For a core facility, the recipient will be a customer.
+2. Recipients receive an email notification of the share, and can reply with feedback
+3. Upon finalization of the data set, providers can initiate delivery of the uploaded project to a recipient (`ddsclient deliver`). By default, this will deliver a copy of the project, and the provider will retain their copy.
+4. Recipients receive an email notification that the project is ready for delivery, and are directed to a website to accept or decline
+5. Upon acceptance, ownership of the project (or by default, a copy of the project) is transferred to the recipient. Upon decline, the user must provide a reason, and no ownership transfer takes place. In either case, email notifications are sent to the provider.
 6. Notification messages and user actions are recorded in a database.
 
 These operations are driven by the data provider using the DukeDSClient command-line tool, but trigger email notifications through the [D4S2 web service](https://d4s2.gcb.duke.edu).
@@ -17,8 +17,10 @@ These operations are driven by the data provider using the DukeDSClient command-
 
 DukeDSClient can share and transfer projects to other DukeDS users by using the `share` and `deliver` modes.
 
-- `ddsclient share -p <Project Name> --user <NetID>`: Gives a user access to a project, and emails them a notification
-- `ddsclient deliver -p <Project Name> --user <NetID>`: Copies a project and initiates transfer of the copy to the user. User receives an email with a link to accept or decline the project. Upon acceptance by user, project is transferred to user.
+- `ddsclient share -p <Project Name> --user <NetID>`: Gives a user read-only access to a project, and emails them a notification
+- `ddsclient deliver -p <Project Name> --user <NetID>`: By default, copies a project, then initiates transfer of the copy to the user. User receives an email with a link to accept or decline the transfer. When the user accepts, ownership of the project (by default a copy) is transferred to the user.
+
+If delivering a project as a copy, it is up to the provider to archive (delete) their retained copy of the project if and when appropriate.  
 
 ## Email template setup
 
@@ -36,7 +38,7 @@ If you wish to use a **service account**, you must login to Duke Data Service wi
 
 ## Sharing a project
 
-Sharing is intended as the first step in data delivery workflow. As the owner, you maintain ownership of the data, but grant access to it.
+Sharing is intended as the first step in a data delivery workflow. As the owner, you maintain ownership of the data, but grant (read-only) access to it. The project to be shared is identified by its name; project names can be listed using `ddsclient list`.
 
 To share a project:
 
@@ -52,13 +54,7 @@ ddsclient share -p <Project Name> --email <email.address@duke.edu>
 
 *Sharing by NetID is recommended, as sharing by email address will fail if the recipient has never logged into Duke Data Service.*
 
-When sharing a project, the recipient will be assigned the **file_downloader** role. To specify a different role, use the `--auth_role` flag.
-
-### Notes
-
-Project names can be listed using `ddsclient list`.
-
-Roles can be listed with `ddsclient list_auth_roles`
+When sharing a project, the recipient will be assigned the **file_downloader** role. To specify a different role, use the `--auth_role` flag. Roles can be listed with `ddsclient list_auth_roles`.
 
 ## Delivering a project
 
