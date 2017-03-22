@@ -58,7 +58,7 @@ When sharing a project, the recipient will be assigned the **file_downloader** r
 
 ## Delivering a project
 
-After sharing and reviewing the project, the owner can deliver it to the customer. It removes any shared permissions, copies the project, and begins a transfer of that copied project to the customer.
+After sharing and reviewing the project, the owner can deliver it to the customer. Delivery removes access given by `share`, copies the project, and notifies the customer that the copy is waiting for their action.
 
 To deliver a project:
 
