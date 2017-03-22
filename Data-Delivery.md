@@ -49,7 +49,7 @@ ddsclient share -p <Project Name> --user <username>
 or
 
 ```
-ddsclient share -p <Project Name> --email <email.address@comain.com>
+ddsclient share -p <Project Name> --email <email.address@domain.com>
 ```
 
 *Specifying recipient by username (NetID for Duke users)  is recommended, as sharing by email address will fail if the recipient has never logged into Duke Data Service.*
