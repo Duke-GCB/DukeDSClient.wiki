@@ -1,5 +1,3 @@
-# Data Delivery
-
 As part of an initiative to promote good data stewardship practices for data providers and their customers, DukeDSClient integrates with a web service to facilitate data delivery through Duke Data Service.
 
 We've designed a data delivery workflow to streamline the following activities:
@@ -30,7 +28,7 @@ Prior to sharing or delivering data with ddsclient, you **must have a set of ema
 
 ## Client configuration
 
-Share and deliver require a valid config file, as described in [Agent User Keys (setup)](Agent User Keys (setup)).
+Share and deliver require a valid config file, as described in [Agent User Keys (setup)](Agent-User-Keys-(setup))
 
 Share and delivery use the email address associated with the user for notifications. So, if you deliver data from your NetID, the notification email will come from your email address and the acceptance notices will be sent there as well.
 
@@ -92,4 +90,3 @@ To filter files and directories when making the copy (e.g. to suppress a `raw` d
 ddsclient deliver -p project1 --user abc12 --exclude raw
 ddsclient deliver -p project1 --user abc12 --include results
 ```
-
