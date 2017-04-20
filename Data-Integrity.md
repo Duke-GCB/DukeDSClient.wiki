@@ -1,5 +1,5 @@
-## DukeDS Back End
-The current backend storage is [OpenStack Swift](https://docs.openstack.org/developer/swift/overview_architecture.html).
+## Back End Data Store
+The current DukeDS backend storage is [OpenStack Swift](https://docs.openstack.org/developer/swift/overview_architecture.html).
 
 Each file is replicated a number of times based on configuration.
 
