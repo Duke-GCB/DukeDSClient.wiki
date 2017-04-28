@@ -22,11 +22,78 @@ DukeDSClient can share and transfer projects to other DukeDS users by using the 
 
 If delivering a project as a copy, it is up to the provider to archive (delete) their retained copy of the project if and when appropriate.  
 
-## Email template setup
+## Email templates
+
+### Setup
 
 `share` and `deliver` both trigger notification emails from our system. We use a simple template system so that providers of data can customize the message and signature in these emails.
 
 Prior to sharing or delivering data with ddsclient, you **must have a set of email templates registered**. Contact [gcb-help@duke.edu](mailto:gcb-help@duke.edu) for more information
+
+### Customization
+
+Email templates use the [jinja](http://jinja.pocoo.org/) templating system, which allows simple variable substitution for data like the project's name and URL, but also flexible conditionals. The following templates are available for use in email templates:
+
+| Variable Name | Description |
+| ------------- | ------------|
+| `project_name` | Name of the project in Duke Data Service |
+| `recipient_name` | Full name of the user receiving the share or delivery | 
+| `recipient_email` | Email address of the user receiving the share or delivery |
+| `sender_email` | Email address of the user sending the share or delivery |
+| `sender_name` | Full name of the user sending the share or delivery |
+| `project_url` | URL of the project in Duke Data Service Web Portal |
+| `accept_url` | URL where recipient can accept or decline project transfer (**delivery only**)
+| `process_type` | State of the delivery (e.g. "accept" or "decline", **delivery status only**)
+| `message` | Reason given by recipient if delivery was declined (**delivery status only**)
+| `user_message` | Additional information supplied by the sender when creating the share or delivery (see below) |
+
+### User Message
+
+Email templates are designed to provide a consistent way to communicate with users, so most of the fields and text will be based on the common details above. In many cases though, it's common to add a note about a particular data set or delivery. To do this, we've added the `user_message` variable. It can be included in the email template, and provided by DukeDSClient when sharing or delivering.
+
+Example email template:
+
+```
+Hello {{ recipient_name }},
+
+You have been granted access to '{{ project_name }}'. This project can be viewed at {{ project_url }}.
+
+{% if user_message %}
+{{ sender_name }} also wanted to inform you that:
+{{ user_message }}
+{% endif %}
+
+Regards,
+{{ sender_name }}
+{{ sender_email }}
+ 
+```
+
+Example command. The user message can be read from a text file, or interactively as shown below:
+
+```
+$ ddsclient share -p mouse --user msmith --msg-file -
+Enter message and press CTRL-d when done:
+We were unable to analyze sample 412, so it is not included in these results.
+Sharing project.
+...
+```
+
+Resulting share email:
+
+```
+Hello Mary Smith,
+
+You have been granted access to 'Project ABC'. This project can be viewed at https://dataservice.duke.edu/#/project/faba-c3-de
+
+Fred Jones also wanted to inform you that:
+We were unable to analyze sample 412, so it is not included in these results.
+
+Regards,
+Fred Jones
+fjones@example.edu
+ 
+```
 
 ## Client configuration
 
