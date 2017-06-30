@@ -1,6 +1,6 @@
-Thank you for participating in our pilot effort to deliver data sets from GCB cores to researchers. We are committed to supporting the GCB core facilities and encouraging best practices for data stewardship among the Duke research community. Your feedback to shape this process will be incredibly valuable, so we appreciate your participation.
+Thank you for participating in our pilot effort to deliver data sets from GCB shared resources to researchers. We are committed to supporting the GCB shared resources and encouraging best practices for data stewardship among the Duke research community. Your feedback to shape this process will be incredibly valuable, so we appreciate your participation.
 
-As the core facility produces and uploads your data set, you will receive emails from our system, notifying you of the state of your data and prompting you to take action on it. 
+As the shared resource produces and uploads your data set, you will receive emails from our system, notifying you of the state of your data and prompting you to take action on it. 
 
 We ask that you record your experiences at each stage and provide timely feedback on how the process works for you. All feedback is welcome, but we do have a few key questions that we're targeting. Please reply to this email with your answers to the below:
 
