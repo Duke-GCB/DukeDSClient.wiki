@@ -6,7 +6,7 @@ We ask that you record your experiences at each stage and provide timely feedbac
 
 ## Task 1: Background
 
-1. What is your familiarity with the shared resource providing your data? Have you worked with them before?
+1. What is your familiarity with the core facility? Have you worked with them before?
 2. What is your familiarity with Duke Data Service? Have you used it before this project?
 3. What is your familiarity with other data distribution systems (e.g. FTP/Owncloud/Express)?
 
