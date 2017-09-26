@@ -15,3 +15,4 @@ The user configuration file location is overridable by setting the environment v
 - `debug` - set to True to print a stack trace on error instead of just the message. (default=False)
 - `d4s2_url` - url to the d4s2 share service. (default=https://d4s2.gcb.duke.edu/api/v1)
 - `file_exclude_regex` - regular expression that determines which files are to be skipped. (default=^\.DS_Store$|^\.ddsclient$|^\.\_). This excludes ., .DS_Store and .ddsclient config files.
+- `get_page_size` - how many items to fetch in one page from a DukeDS resource. Default 100. This value can be decreased if you are having trouble working with large projects that result in 500 errors due to DukeDS timeouts. Decreasing this value will make fetching project details take longer.
