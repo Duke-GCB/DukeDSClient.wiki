@@ -55,7 +55,9 @@ If the `.ddsignore` file was moved to `project1/data/.ddsignore` only `project1/
 Given a project with this layout:
 ```
 project2/
+project2/data/
 project2/data/backup.zip
+project2/data2/
 project2/data2/backup.zip
 ```
 Create a file at `project2/.ddsignore` with the following contents:
@@ -67,3 +69,27 @@ This would skip uploading these files:
 project2/data2/backup.zip
 ```
 The `project2/data/backup.zip` file would still be included.
+
+
+## Skip folders
+Given a project with this layout:
+```
+project2/
+project2/partA/
+project2/partA/save/
+project2/partA/save/backup.zip
+project2/partB/
+project2/partB/save/
+project2/partB/save/backup.zip
+```
+Create a file at `project2/.ddsignore` with the following contents:
+```
+save/
+```
+This would skip uploading these items:
+```
+project2/partA/save/
+project2/partA/save/backup.zip
+project2/partB/save/
+project2/partB/save/backup.zip
+```
