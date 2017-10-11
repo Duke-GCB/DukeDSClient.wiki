@@ -14,3 +14,25 @@ Pattern	Meaning
 [!seq]	matches any character not in seq
 ```
 
+# Examples
+
+## Skip files that end in .log
+Given a project with this layout:
+```
+project1/data
+project1/data/file1.log
+project1/data/file2.zip
+project1/data/file3.bam
+```
+
+Uploaded with a command like this:
+```
+ddsclient upload -p MyProject1 project1/
+```
+
+Create a file at `project1/.ddsignore` with the following contents:
+```
+*.log
+```
+
+In this example a file could also be created at `project1/data/.ddsignore` and have the same effect.
