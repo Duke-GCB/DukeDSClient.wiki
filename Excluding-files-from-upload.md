@@ -3,9 +3,10 @@ Users can limit what is uploaded from a folder by creating a file named `.ddsign
 This file contains a list of file/folder patterns that should be excluded.
 
 Each line in a `.ddsignore` file specifies a pattern. 
-These patterns follow the [Python fnmatch](https://docs.python.org/2/library/fnmatch.html) Unix shell-style wildcards.
 
-Special characters used in shell-style wildcards:
+These patterns follow the [python fnmatch](https://docs.python.org/2/library/fnmatch.html) Unix shell-style wildcards.
+
+Special characters used in [shell-style wildcards](https://docs.python.org/2/library/fnmatch.html):
 ```
 Pattern	Meaning
 *	matches everything
@@ -13,6 +14,8 @@ Pattern	Meaning
 [seq]	matches any character in seq
 [!seq]	matches any character not in seq
 ```
+Important distinction from standard unix shell matching [python fnmatch](https://docs.python.org/2/library/fnmatch.html):
+> Note that the filename separator ('/' on Unix) is not special to this module. ... Similarly, filenames starting with a period are not special for this module, and are matched by the * and ? patterns.
 
 Using the `--dry-run` option with `upload` command can help you test out what will be uploaded while creating `.ddsignore` files.
 
