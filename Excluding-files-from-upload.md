@@ -1,4 +1,4 @@
-# ddsignore files limit what is uploaded from a folder
+# ddsignore files limit what is uploaded
 Users can limit what is uploaded from a folder by creating a file named `.ddsignore`.
 This file contains a list of file/folder patterns that should be excluded.
 
