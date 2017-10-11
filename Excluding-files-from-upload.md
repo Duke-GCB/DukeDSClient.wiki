@@ -14,15 +14,18 @@ Pattern	Meaning
 [!seq]	matches any character not in seq
 ```
 
+Using the `--dry-run` option with `upload` command can help you test out what will be uploaded while creating `.ddsignore` files.
+
 # Examples
 
 ## Skip files that end in .log
 Given a project with this layout:
 ```
-project1/data
+project1/data/
 project1/data/file1.log
 project1/data/file2.zip
 project1/data/file3.bam
+project1/somefile.log
 ```
 
 Uploaded with a command like this:
@@ -34,5 +37,11 @@ Create a file at `project1/.ddsignore` with the following contents:
 ```
 *.log
 ```
+This would skip uploading these files:
+```
+project1/data/file1.log
+project1/somefile.log
+```
 
-In this example a file could also be created at `project1/data/.ddsignore` and have the same effect.
+If the `.ddsignore` file was moved to `project1/data/.ddsignore` only `project1/data/file1.log` would be skipped.
+
