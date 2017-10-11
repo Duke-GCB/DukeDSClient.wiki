@@ -1,6 +1,7 @@
 # `.ddsignore` files limit what is uploaded
 Users can limit what is uploaded from a folder by creating a file named `.ddsignore`.
 This file contains a list of file/folder patterns that should be excluded.
+These patterns are only applied on files/folders within the folder the `.ddsignore` file is contained.
 
 Each line in a `.ddsignore` file specifies a pattern. 
 
@@ -21,9 +22,10 @@ Using the `--dry-run` option with `upload` command can help you test out what wi
 
 # Examples
 
-## Skip files that end in .log
+## Skip files that end in a particular extension
 Given a project with this layout:
 ```
+project1/
 project1/data/
 project1/data/file1.log
 project1/data/file2.zip
@@ -48,3 +50,20 @@ project1/somefile.log
 
 If the `.ddsignore` file was moved to `project1/data/.ddsignore` only `project1/data/file1.log` would be skipped.
 
+
+## Skip files contained in particular folders
+Given a project with this layout:
+```
+project2/
+project2/data/backup.zip
+project2/data2/backup.zip
+```
+Create a file at `project2/.ddsignore` with the following contents:
+```
+data2/*.zip
+```
+This would skip uploading these files:
+```
+project2/data2/backup.zip
+```
+The `project2/data/backup.zip` file would still be included.
