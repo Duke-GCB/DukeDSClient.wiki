@@ -22,13 +22,16 @@ for remote_file_path in remote_file_paths:
 # to 'data1.bam' in the current directory
 DukeDS.download_file('mouse', 'results/data1.bam')
 
-# Download the file at remote path 'results/data1.bam' in project 'mouse' to '/tmp/data1.bam'
+# Download the file at remote path 'results/data1.bam' in project 'mouse' 
+# to '/tmp/data1.bam'
 DukeDS.download_file('mouse', 'results/data1.bam', '/tmp/data1.bam')
 
-# Upload a file to 'results/data2.bam' into project 'mouse' at remote path 'data2.bam'
+# Upload a file to 'results/data2.bam' into project 'mouse' 
+# at remote path 'data2.bam'
 DukeDS.upload_file('mouse', '/tmp/data2.bam)
 
-# Upload a file to 'results/data2.bam' into project 'mouse' at remote path 'results2/data2.bam'
+# Upload a file to 'results/data2.bam' into project 'mouse' 
+# at remote path 'results2/data2.bam'
 DukeDS.upload_file('mouse', '/tmp/data2.bam, 'results2/data2.bam')
 
 # Delete the remote file 'results2/data2.bam' in project 'mouse'
