@@ -41,7 +41,7 @@ DukeDS.delete_file('mouse', 'results2/data2.bam')
 DukeDS.delete_project('mouse')
 ```
 
-## Advanced Option: Caching
+## Advanced Options
 Users working with large numbers of files can use a `Session` object instead of `DukeDS`.
 
 This object caches some data to speed up successive operations.
@@ -58,3 +58,4 @@ for project_name in project_names:
 
 ```
 
+There is also a [`ddsc.sdk.client.Client`](https://github.com/Duke-GCB/DukeDSClient/blob/master/ddsc/sdk/client.py) object that provides an object oriented interface for working with the DukeDS API.
