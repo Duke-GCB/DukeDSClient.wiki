@@ -1,4 +1,4 @@
-Follow along the regular setup here: https://github.com/Duke-GCB/DukeDSClient/wiki/Agent-User-Keys-(setup)
+Follow along the [regular setup](Agent-User-Keys-(setup)).
 
 ## Create your config file
 One way to create the `~/.ddsclient` file is use Notepad.
