@@ -18,24 +18,24 @@ remote_file_paths = DukeDS.list_files('mouse')
 for remote_file_path in remote_file_paths:
     print remote_file_path
 
-# Download the file at remote path 'results/data1.bam' in project 'mouse'
+# Download the file at remote path '/results/data1.bam' in project 'mouse'
 # to 'data1.bam' in the current directory
-DukeDS.download_file('mouse', 'results/data1.bam')
+DukeDS.download_file('mouse', '/results/data1.bam')
 
-# Download the file at remote path 'results/data1.bam' in project 'mouse' 
+# Download the file at remote path '/results/data1.bam' in project 'mouse' 
 # to '/tmp/data1.bam'
-DukeDS.download_file('mouse', 'results/data1.bam', '/tmp/data1.bam')
+DukeDS.download_file('mouse', '/results/data1.bam', '/tmp/data1.bam')
 
-# Upload a file to 'results/data2.bam' into project 'mouse' 
+# Upload a file from '/tmp/data2.bam' into project 'mouse' 
 # at remote path 'data2.bam'
 DukeDS.upload_file('mouse', '/tmp/data2.bam)
 
-# Upload a file to 'results/data2.bam' into project 'mouse' 
-# at remote path 'results2/data2.bam'
-DukeDS.upload_file('mouse', '/tmp/data2.bam, 'results2/data2.bam')
+# Upload a file from '/tmp/data2.bam' into project 'mouse' 
+# at remote path '/results2/data2.bam'
+DukeDS.upload_file('mouse', '/tmp/data2.bam, '/results2/data2.bam')
 
-# Delete the remote file 'results2/data2.bam' in project 'mouse'
-DukeDS.delete_file('mouse', 'results2/data2.bam')
+# Delete the remote file '/results2/data2.bam' in project 'mouse'
+DukeDS.delete_file('mouse', '/results2/data2.bam')
 
 # delete the project named 'mouse'
 DukeDS.delete_project('mouse')
