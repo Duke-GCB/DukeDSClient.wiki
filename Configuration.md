@@ -10,8 +10,8 @@ The user configuration file location is overridable by setting the environment v
 - `agent_key` - key that identifies the software agent we are using with the DukeDS service.
 - `auth` - temporary authorization token to use instead of user_key/agent_key. (default= value of `DUKE_DATA_SERVICE_AUTH` environment variable).
 - `upload_bytes_per_chunk ` - size of a chunk of a file uploaded to DukeDS. (default=100MB)- can change how long it takes to upload a file (download chunk size is programmatically determined).
-- `upload_workers` - how many workers (CPUs) to use when uploading. (default=number CPUs on machine)
-- `download_workers ` - how many workers (CPUs) to use when downloading. (default=number CPUs on machine)
+- `upload_workers` - how many workers (CPUs) to use when uploading. (default=number CPUs on machine or 8 whichever is less)
+- `download_workers ` - how many workers (CPUs) to use when downloading. (default=number CPUs on machine or 4 whichever is less)
 - `debug` - set to True to print a stack trace on error instead of just the message. (default=False)
 - `d4s2_url` - url to the d4s2 share service. (default=https://d4s2.gcb.duke.edu/api/v1)
 - `file_exclude_regex` - regular expression that determines which files are to be skipped. (default=^\.DS_Store$|^\.ddsclient$|^\.\_). This excludes ., .DS_Store and .ddsclient config files.
