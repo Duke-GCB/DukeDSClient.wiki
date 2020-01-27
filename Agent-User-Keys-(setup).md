@@ -22,7 +22,7 @@ Pick a descriptive name for your software agent as it will be associated with th
 
 You how have your user and agent key in your clipboard.
 
-Create a file at ~/.ddsclient and paste your clipboard contents into it.
+Create a file at ~/.ddsclient (do not add `.txt` or any other extension) and paste your clipboard contents into it.
 It should look similar to this:
 ```
 {
