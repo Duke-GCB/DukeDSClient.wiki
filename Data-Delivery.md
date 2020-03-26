@@ -9,7 +9,7 @@ We've designed a data delivery workflow to streamline the following activities:
 5. Upon acceptance, ownership of the project is transferred to the recipient. Upon decline, the user must provide a reason, and no ownership transfer takes place. In either case, email notifications are sent to the provider.
 6. Notification messages and user actions are recorded in a database.
 
-These operations are driven by the data provider using the DukeDSClient command-line tool, but trigger email notifications through the [D4S2 web service](https://datadelivery.genome.duke.edu).
+These operations are driven by the data provider using the DukeDSClient command-line tool, but trigger email notifications through the [Data Delivery Website](https://datadelivery.genome.duke.edu). You can also monitor your deliveries by from the [Data Delivery Website](https://datadelivery.genome.duke.edu).
 
 **Data delivery is currently in pilot phase.** Please contact [gcb-help@duke.edu](mailto:gcb-help@duke.edu) for more information.
 
@@ -125,7 +125,7 @@ When sharing a project, the recipient will be assigned the **file_downloader** r
 
 ## Delivering a project
 
-After sharing and reviewing the project, the owner can deliver it to the customer. Delivery removes access given by `share`, copies the project, and notifies the customer that the copy is waiting for their action.
+After sharing and reviewing the project, the owner can deliver it to the customer. Delivery removes access given by `share`, and notifies the customer that the delivery is waiting for their action.
 
 To deliver a project:
 
@@ -143,15 +143,15 @@ ddsclient deliver -p <Project Name> --email <email.address@domain.com>
 
 ### Customizing delivery
 
-`ddsclient deliver` will copy the project before transferring. To do so, it downloads it entirely to local disk, and then uploads that to a new project. This lets the provider keep the original, but can be disabled with the `--skip_copy_project` argument:
+`ddsclient deliver` by default transfers the project to the recipient and you will be given download permissions. To deliver a copy of the project you can run a command like so:
 
 ```
-ddsclient deliver -p project1 --user abc12 --skip_copy_project
+ddsclient deliver -p project1 --user abc12 --copy
 ```
 
 To filter files and directories when making the copy (e.g. to suppress a `raw` directory), you can use the `--exclude` or `--include` options:
 
 ```
-ddsclient deliver -p project1 --user abc12 --exclude raw
-ddsclient deliver -p project1 --user abc12 --include results
+ddsclient deliver -p project1 --user abc12 --copy --exclude raw
+ddsclient deliver -p project1 --user abc12 --copy --include results
 ```
