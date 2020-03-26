@@ -4,12 +4,12 @@ We've designed a data delivery workflow to streamline the following activities:
 
 1. After uploading a dataset to DukeDS as a project, providers can share it in read-only mode with a recipient (`ddsclient share`). For a core facility, the recipient will be a customer.
 2. Recipients receive an email notification of the share, and can reply with feedback
-3. Upon finalization of the data set, providers can initiate delivery of the uploaded project to a recipient (`ddsclient deliver`). By default, this will deliver a copy of the project, and the provider will retain their copy.
+3. Upon finalization of the data set, providers can initiate delivery of the uploaded project to a recipient (`ddsclient deliver`).
 4. Recipients receive an email notification that the project is ready for delivery, and are directed to a website to accept or decline
-5. Upon acceptance, ownership of the project (or by default, a copy of the project) is transferred to the recipient. Upon decline, the user must provide a reason, and no ownership transfer takes place. In either case, email notifications are sent to the provider.
+5. Upon acceptance, ownership of the project is transferred to the recipient. Upon decline, the user must provide a reason, and no ownership transfer takes place. In either case, email notifications are sent to the provider.
 6. Notification messages and user actions are recorded in a database.
 
-These operations are driven by the data provider using the DukeDSClient command-line tool, but trigger email notifications through the [D4S2 web service](https://d4s2.gcb.duke.edu).
+These operations are driven by the data provider using the DukeDSClient command-line tool, but trigger email notifications through the [D4S2 web service](https://datadelivery.genome.duke.edu).
 
 **Data delivery is currently in pilot phase.** Please contact [gcb-help@duke.edu](mailto:gcb-help@duke.edu) for more information.
 
@@ -18,7 +18,7 @@ These operations are driven by the data provider using the DukeDSClient command-
 DukeDSClient can share and transfer projects to other DukeDS users by using the `share` and `deliver` modes.
 
 - `ddsclient share -p <Project Name> --user <NetID>`: Gives a user read-only access to a project, and emails them a notification
-- `ddsclient deliver -p <Project Name> --user <NetID>`: By default, copies a project, then initiates transfer of the copy to the user. User receives an email with a link to accept or decline the transfer. When the user accepts, ownership of the project (by default a copy) is transferred to the user.
+- `ddsclient deliver -p <Project Name> --user <NetID>`: User receives an email with a link to accept or decline the transfer. When the user accepts, ownership of the project is transferred to the user. If you wish to deliver a copy of the project and retain the original add the `--copy` flag.
 
 If delivering a project as a copy, it is up to the provider to archive (delete) their retained copy of the project if and when appropriate.  
 
