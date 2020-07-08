@@ -22,3 +22,15 @@ On your desktop create a shortcut:
 
 Doubleclick this shortcut to start a terminal for using ddsclient.
 If you just open cmd.exe you will get an error about unicode support using ddsclient.
+
+## Terminal output pausing
+On Windows if you click in the terminal window this may cause the output from a command to freeze.
+This can cause ddsclient to appear frozen(even though it is making progress).
+You can press the Enter key and the terminal will unfreeze after clicking on it.
+To disable this freezing output when clicking functionality: 
+- right-click your "DukeDSClient-Terminal" shortcut
+- Click Properties
+- Click the Options tab
+- Uncheck "QuickEdit mode"
+- Click Apply
+Then when you open a new terminal using this shortcut this troublesome feature will be disabled.
