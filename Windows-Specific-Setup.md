@@ -34,4 +34,4 @@ To disable this freezing output when clicking functionality:
 - Uncheck "QuickEdit mode"
 - Click Apply
 Then when you open a new terminal using this shortcut this troublesome feature will be disabled.
-The down side of turning this off is you will have to right-click and choose Mark to copy some text from the terminal.
+The down side of turning this off is you will have to right-click and choose Mark to select text from within the terminal.
