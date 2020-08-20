@@ -8,7 +8,8 @@ One way to create the `.ddsclient` file in your home directory is use TextEdit.
 * Paste in the data from your clipboard from the above guide
 * Click File->Save
 * In the Save dialog
-    * Enter ".ddsclient" for Save As:
-    * Make sure Where: is set to your home directory
+    * Enter ".ddsclient" for `Save As`:
+    * Make sure `Where` is set to your home directory
+    * Uncheck `If no extension is provided use ".txt"`
     * Click Save
     * If you are prompted with a warning about dot being reserved click `Use "."`
