@@ -32,7 +32,11 @@ It should look similar to this:
 }
 ```
 
-You should be able to now use ddsclient: [README.md](../README.md)
+If you need help creating the `.ddsclient` config file we have the following guides:
+- [Creating the ddsclient config file on a Mac](https://github.com/Duke-GCB/DukeDSClient/wiki/Mac-Specific-Setup#create-your-config-file)
+- [Creating the ddsclient config file on a Windows](https://github.com/Duke-GCB/DukeDSClient/wiki/Windows-Specific-Setup#create-your-config-file)
+
+You should be able to now use ddsclient: [README.md](../blob/master/README.md)
 
 
 ## Custom url configuration
