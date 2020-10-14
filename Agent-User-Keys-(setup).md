@@ -36,6 +36,12 @@ If you need help creating the `.ddsclient` config file we have the following gui
 - [Creating the ddsclient config file on a Mac](https://github.com/Duke-GCB/DukeDSClient/wiki/Mac-Specific-Setup#create-your-config-file)
 - [Creating the ddsclient config file on a Windows Computer](https://github.com/Duke-GCB/DukeDSClient/wiki/Windows-Specific-Setup#create-your-config-file)
 
+## Linux/Mac config file permissions
+If you are using Linux or Mac you will need to limit permissions of your config file.
+To do so run the following command:
+```
+chmod 600 ~/.ddsclient
+```
 You should be able to now use ddsclient: [README.md](../blob/master/README.md#usage)
 
 
