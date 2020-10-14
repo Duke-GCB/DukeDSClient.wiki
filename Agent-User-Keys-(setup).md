@@ -47,7 +47,7 @@ chmod 600 ~/.ddsclient
 You should be able to now use ddsclient: [README.md](../blob/master/README.md#usage)
 
 ## Custom url configuration
-If you are working with the uatest or dev server you will need to add the appropriate url to ~/.ddsclient.
+If you are working with the uatest or dev servers you will need to add the appropriate url to ~/.ddsclient.
 
 ```
 {
