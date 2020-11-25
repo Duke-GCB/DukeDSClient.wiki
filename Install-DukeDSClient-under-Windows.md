@@ -33,8 +33,6 @@ Click search, then type "cmd" into the box, then select "Command Prompt".
 
 ### Create a Virtual Environment
 
-![Create Virtual Environment](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/WindowsPythonVirtualEnv.png)
-
 Within the command prompt window type the following command:
 ```
 py -3 -m venv %HOMEPATH%\dds
@@ -49,40 +47,14 @@ python3 -m venv %HOMEPATH%\dds
 
 ### Create a Desktop Shortcut
 
-![Create Shortcut](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/CreateShortcut.png)
-
-Right-click on your desktop, choose New -> Shortcut
-
-### Enter Shortcut Location
-
-![Enter Location](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/EnterLocation.png)
-
-Setup the shortcut location to activate the virtual environment
-
-```
-C:\Windows\System32\cmd.exe /K %HOMEPATH%\dds\Scripts\activate
-```
-
-Then Click Next
-
-### Name Shortcut
-
-![Name Shortcut](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/NameShortcut.png)
-
-Enter the following for the shortcut name:
-
-```
-DukeDSClient-Terminal
-```
-Then Click __Finish__
-
-### Open Shortcut Properties
-
-![Shortcut Properties](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/ShortcutProperties.png)
-
-### Set Start In
-
-![Set Start In](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/SetStartIn.png)
+- Right-click on your desktop, choose New -> Shortcut
+- Enter `C:\Windows\System32\cmd.exe /K %HOMEPATH%\dds\Scripts\activate` for the shortcut location
+- Click Next
+- Enter `DukeDSClient-Terminal` for the shortcut name
+- Click __Finish__
+- Right-Click the __DukeDSClient-Terminal__ shortcut
+- Click __Properties__
+- Enter `%HOMEPATH%` in the __Start In__ field
 
 ## Install DDS in the Virtual Environment
 
