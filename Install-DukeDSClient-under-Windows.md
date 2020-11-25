@@ -33,7 +33,7 @@ Click search, then type "cmd" into the box, then select "Command Prompt".
 
 ### Create a Virtual Environment
 
-Within the command prompt window type the following command:
+Within the command prompt window type the following command to create a virtual environment named __dds__:
 ```
 py -3 -m venv %HOMEPATH%\dds
 ```
