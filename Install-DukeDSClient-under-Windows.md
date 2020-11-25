@@ -50,7 +50,7 @@ python3 -m venv %HOMEPATH%\dds
 ### Create a Desktop Shortcut
 
 - Right-click on your desktop, choose New -> Shortcut
-- Enter `C:\Windows\System32\cmd.exe /K %HOMEPATH%\dds\Scripts\activate` for the shortcut location
+- Enter `C:\Windows\System32\cmd.exe /K %HOMEPATH%\dds\Scripts\activate && CHCP 65001 && set PYTHONIOENCODING=UTF-8` for the shortcut location
 - Click Next
 - Enter `DukeDSClient-Terminal` for the shortcut name
 - Click __Finish__
