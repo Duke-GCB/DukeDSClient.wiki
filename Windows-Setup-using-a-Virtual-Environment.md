@@ -77,6 +77,8 @@ Then Click __Finish__
 
 ## Install DDS
 Double-click your __DukeDSClient-Terminal__ desktop shortcut 
+
+In the command prompt install DukeDSClient using the following command:
 ```
 pip3 install --upgrade DukeDSClient
 ```
