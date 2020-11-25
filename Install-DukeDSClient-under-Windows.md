@@ -47,6 +47,8 @@ python3 -m venv %HOMEPATH%\dds
 
 ## Create a Shortcut to the Virtual Environment
 
+The shortcut will activate the virtual environment and setup unicode support for the command prompt.
+
 - Right-click on your desktop, choose New -> Shortcut
 - Enter `C:\Windows\System32\cmd.exe /K %HOMEPATH%\dds\Scripts\activate && CHCP 65001 && set PYTHONIOENCODING=UTF-8` for the shortcut location
 - Click Next
