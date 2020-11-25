@@ -84,12 +84,11 @@ Then Click __Finish__
 
 ![Set Start In](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/SetStartIn.png)
 
-# Install DDS
+# Install DDS in the Virtual Environment
 
-## Install DDS
-Double-click your __DukeDSClient-Terminal__ desktop shortcut 
+Double-click your __DukeDSClient-Terminal__ desktop shortcut
 
-In the command prompt install DukeDSClient using the following command:
+In the Command Prompt window install DukeDSClient using the following command:
 ```
 pip3 install --upgrade DukeDSClient
 ```
