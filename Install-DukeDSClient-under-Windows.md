@@ -1,3 +1,14 @@
+# Overview
+
+The most reliable way to install DukeDSClient on Windows is using a [python virtual environment](https://docs.python.org/3/tutorial/venv.html).
+
+__Steps__
+- Download and Install Python
+- Create a Virtual Environment
+- Create a Shortcut to the Virtual Environment
+- Install DDS in the Virtual Environment
+
+
 # Download and Install Python
 
 ## Download Python
