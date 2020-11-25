@@ -58,7 +58,7 @@ python3 -m venv %HOMEPATH%\dds
 
 ## Install DDS in the Virtual Environment
 
-Double-click your __DukeDSClient-Terminal__ desktop shortcut
+Double-click your __DukeDSClient-Terminal__ desktop shortcut.
 
 In the Command Prompt window install DukeDSClient using the following command:
 ```
