@@ -29,7 +29,9 @@ Run the Python Installer using the default options.
 
 ![Run Command Prompt](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/RunCommandPrompt.png)
 
-Click search, then type "cmd" into the box, then select "Command Prompt".
+- Click search in the taskbar
+- Type "cmd" into the box
+- Select the "Command Prompt" item
 
 ### Create a Virtual Environment
 
