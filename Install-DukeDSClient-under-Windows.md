@@ -44,6 +44,7 @@ If you receive a __Command Not Found__ error for the above command use this comm
 ```
 python3 -m venv %HOMEPATH%\dds
 ```
+Close the terminal
 
 ## Create a Shortcut to the Virtual Environment
 
