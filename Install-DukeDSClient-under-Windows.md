@@ -6,7 +6,7 @@ __Steps__
 - Download and Install Python
 - Create a Virtual Environment
 - Create a Shortcut to the Virtual Environment
-- Install DDS in the Virtual Environment
+- Install DukeDSClient in the Virtual Environment
 
 
 ## Download and Install Python
@@ -58,7 +58,7 @@ The shortcut will activate the virtual environment and setup unicode support for
 - Click __Properties__
 - Enter `%HOMEPATH%` in the __Start In__ field
 
-## Install DDS in the Virtual Environment
+## Install DukeDSClient in the Virtual Environment
 
 Double-click your __DukeDSClient-Terminal__ desktop shortcut.
 
