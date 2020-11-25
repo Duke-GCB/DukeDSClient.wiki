@@ -31,7 +31,7 @@ Run the Python Installer using the default options.
 
 - Click search in the taskbar
 - Type "cmd" into the box
-- Select the "Command Prompt" item
+- Select the "Command Prompt" app
 
 ### Create a Virtual Environment
 
