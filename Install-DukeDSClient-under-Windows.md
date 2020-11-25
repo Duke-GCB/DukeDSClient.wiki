@@ -93,7 +93,6 @@ In the command prompt install DukeDSClient using the following command:
 ```
 pip3 install --upgrade DukeDSClient
 ```
-![Install DukeDSClient](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/InstallDDS.png)
 
 
 
