@@ -31,6 +31,11 @@ python3 -m venv %HOMEPATH%\dds
 ![Create Shortcut](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/CreateShortcut.png)
 
 ### Enter Location
+Setup the shortcut to activate the virtual environment
+
+```
+C:\Windows\System32\cmd.exe /K %HOMEPATH%\dds\Scripts\activate
+```
 
 ![Enter Location](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/EnterLocation.png)
 
