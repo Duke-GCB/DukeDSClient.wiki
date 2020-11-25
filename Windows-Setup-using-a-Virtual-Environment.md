@@ -1,0 +1,56 @@
+### Download Python
+Go to https://www.python.org/downloads/ and click the Download Python button.
+
+![Python Download](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/PythonDownload.png)
+
+### Install Python
+Run the Python Installer using the default options
+
+![Python Installer](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/PythonInstaller.png)
+
+### Open Windows Command Prompt
+Click search, then type "cmd" into the box, then select "Command Prompt"
+
+![Run Command Prompt](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/RunCommandPrompt.png)
+
+### Create a Virtual Environment
+Within the command prompt window type the following command:
+```
+py -3 -m venv %HOMEPATH%\dds
+```
+
+![Create Virtual Environment](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/WindowsPythonVirtualEnv.png)
+
+If you receive a "Command Not Found" error for the above command use this command instead:
+```
+python3 -m venv %HOMEPATH%\dds
+```
+
+### Create a Desktop Shortcut
+
+![Create Shortcut](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/CreateShortcut.png)
+
+### Enter Location
+
+![Enter Location](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/EnterLocation.png)
+
+### Name Shortcut
+
+![Name Shortcut](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/NameShortcut.png)
+
+### Open Shortcut Properties
+
+![Shortcut Properties](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/ShortcutProperties.png)
+
+### Set Start In
+
+![Set Start In](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/SetStartIn.png)
+
+
+## Install DDS
+
+![Install DukeDSClient](https://github.com/Duke-GCB/DukeDSClient/raw/add-images-for-wiki/docs/images/windows/InstallDDS.png)
+
+
+
+
