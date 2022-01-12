@@ -13,5 +13,6 @@ DukeDSClient is a command line tool to upload/download data files to/from projec
 * [How to exclude files from being uploaded](Excluding-files-from-upload)
 * Usage:
     - [Command line options overview](https://github.com/Duke-GCB/DukeDSClient#usage) in README
+    - [All Commands][All-Commands]
     - [Usage for data delivery](Data-Delivery)
     - [Usage as a developer library](Developer-Usage)
