@@ -1,4 +1,4 @@
-DukeDSClient (3.3.0) Manage projects/folders/files in the duke-data-service
+DukeDSClient (3.3.0)
 
 ## Commands
 ### list
