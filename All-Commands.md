@@ -7,7 +7,7 @@ DO NOT MANUALLY EDIT.
      !!!NOTE!!! -->
 
 # DukeDSClient
-Version 3.3.0
+Version 3.4.0
 
 
 ## Commands
@@ -35,11 +35,11 @@ optional arguments:
 
 
 ### upload
-Uploads local files and folders to a remote host.
+Uploads local files and folders to a remote store. After files are uploaded this command waits for all files to be valid/downloadable.
 
 ```
 usage: ddsclient upload [-h] [--dry-run] (-p ProjectName | -i ProjectUUID)
-                        [--follow-symlinks]
+                        [--follow-symlinks] [--no-check]
                         Folders [Folders ...]
 
 positional arguments:
@@ -55,6 +55,8 @@ optional arguments:
   -i ProjectUUID, --project-id ProjectUUID
                         ID of the project to upload files/folders to..
   --follow-symlinks     Follow symbolic links(experimental).
+  --no-check            Skip checking/waiting for uploaded files to be in the
+                        valid/downloadable state.
 
 ```
 
